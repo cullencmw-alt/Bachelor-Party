@@ -161,7 +161,7 @@
     Loading countdown...
   </div>
 
-  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="RSVP form">
+  <form action="https://formspree.io/f/xdkdyeab" method="POST" aria-label="RSVP form">
     <input type="text" name="name" placeholder="Your Name" required aria-required="true" />
     <input type="email" name="_replyto" placeholder="Your Email" required aria-required="true" />
     <select name="attendance" required aria-required="true">
