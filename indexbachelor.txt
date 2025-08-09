@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bachelor Party: Mission Accepted</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto&display=swap');
+
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #0a0a0a;
+    color: #eee;
+  }
+
+  header {
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ff3b3b;
+    text-shadow: 0 0 10px #ff3b3b, 0 0 20px #ff3b3b;
+  }
+  header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem;
+    margin: 0 20px;
+    text-align: center;
+  }
+
+  main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .briefing {
+    background: rgba(255, 59, 59, 0.1);
+    border: 2px solid #ff3b3b;
+    border-radius: 12px;
+    padding: 25px 30px;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    color: #ffdddd;
+    box-shadow: 0 0 20px #ff3b3b88;
+  }
+
+  .countdown {
+    margin: 25px 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    color: #ffcc00;
+    text-shadow: 0 0 8px #ffcc00bb;
+  }
+
+  form {
+    background: #111111dd;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #ff3b3b88;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto 50px;
+  }
+
+  input, select {
+    font-size: 1rem;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+  }
+
+  input:focus, select:focus {
+    box-shadow: 0 0 10px #ff3b3b;
+    background-color: #220000;
+    color: #ffdddd;
+  }
+
+  button {
+    background-color: #ff3b3b;
+    color: white;
+    font-weight: 700;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #ff5b5b;
+  }
+
+  /* Photo gallery placeholders */
+  .photos {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+  }
+  .photos img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ff3b3baa;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+    transition: transform 0.3s ease;
+  }
+  .photos img:hover {
+    transform: scale(1.05);
+  }
+
+  footer {
+    text-align: center;
+    color: #555;
+    font-size: 0.9rem;
+    padding-bottom: 20px;
+  }
+
+  @media (max-width: 480px) {
+    header h1 {
+      font-size: 2rem;
+      padding: 0 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎯 Bachelor Party: Mission Accepted</h1>
+</header>
+
+<main>
+  <section class="briefing" aria-label="Mission briefing">
+    <p>
+      This bachelor party briefing is classified. You have been selected for a <strong>day and night</strong> of unpredictable events, questionable decisions, and unverified alibis.
+    </p>
+    <p>
+      Location: <strong>Grand Rapids, Michigan</strong>.
+    </p>
+    <p style="color: #ffcc00; font-weight: 700;">
+      Guests are expected to bring <strong>liquor</strong> and <strong>bathing suits</strong>. Suit up accordingly.
+    </p>
+    <p>
+      Your mission—should you choose to accept it—is entirely your own choice. The organizer assumes no knowledge, involvement, or liability for any actions, incidents, or permanent life choices made during this operation.
+    </p>
+    <p>
+      Should any participant be detained, embarrassed, or tattooed, the organizer will disavow all knowledge of your activities.
+    </p>
+  </section>
+
+  <div class="countdown" id="countdown" aria-live="polite">
+    Loading countdown...
+  </div>
+
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="RSVP form">
+    <input type="text" name="name" placeholder="Your Name" required aria-required="true" />
+    <input type="email" name="_replyto" placeholder="Your Email" required aria-required="true" />
+    <select name="attendance" required aria-required="true">
+      <option value="" disabled selected>Select Participation</option>
+      <option value="day">Day Only</option>
+      <option value="night">Night Only</option>
+      <option value="both">Day & Night</option>
+    </select>
+    <button type="submit">Accept Mission</button>
+  </form>
+
+  <section class="photos" aria-label="Party sneak peek photos">
+    <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=60" alt="Group of friends celebrating at a party" />
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="Night city lights with a spy theme" />
+    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=60" alt="Cocktails on a bar table" />
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Classified Bachelor Party — Mission Control
+</footer>
+
+<script>
+  const partyDate = new Date("August 23, 2025 18:00:00").getTime();
+  const countdownEl = document.getElementById("countdown");
+
+  const timer = setInterval(() => {
+    const now = new Date().getTime();
+    const distance = partyDate - now;
+
+    if (distance < 0) {
+      clearInterval(timer);
+      countdownEl.textContent = "The mission is underway!";
+      return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    countdownEl.textContent = `Mission begins in: ${days}d ${hours}h ${minutes}m ${seconds}s`;
+  }, 1000);
+</script>
+
+</body>
+</html>
